@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Maksym Taran</h1>
 
 <p align="center">
-  <b>AI/ML Engineer Intern @ Interform</b> · Data Science @ University of Utah, graduating April 2027<br>
+  <b>Machine Learning Engineer</b> · Data Science @ University of Utah, graduating April 2027<br>
   Looking for full-time ML, SWE, or AI roles after graduation
 </p>
 
@@ -13,13 +13,13 @@
 
 ## About
 
-I work end to end on a print-automation product at Interform, deploying computer vision and 3D reconstruction models into a .NET pipeline, and I build the ML side of a self-hosted LLM workspace at UtahAILab. Alongside that I do research in three University of Utah labs.
+I build the ML side of a self-hosted LLM workspace at UtahAILab and do research in three University of Utah labs. Most recently I worked end to end on a print-automation product at Interform, deploying computer vision and 3D reconstruction models into a .NET pipeline.
 
 Based in Salt Lake City, UT
 
 ## Experience
 
-- **AI/ML Engineer Intern** · Interform · Aug 2026 - Present
+- **AI/ML Engineer Intern** · Interform · Aug 2026 - Nov 2026
 - **Machine Learning Engineer Intern** · Interform · May 2026 - Aug 2026
 - **Co-Founder** · Stealth AI Startup, Sandbox accelerator · Aug 2026 - Present
 - **Product Engineer** · UtahAILab · Jul 2026 - Present
@@ -42,7 +42,9 @@ Based in Salt Lake City, UT
 
 ## Public Projects
 
+- **[Cell Quant Studio](https://quantmycells.com)** · open-source Fiji/ImageJ app that counts cells and measures stains in fluorescence images of brain organoid sections, with a click-through demo on its landing page; built with Ivan Khimach ([source](https://github.com/KiViKatt/ImageJ-SingleCellQuantificationPlugin)) · Python (Jython), Java Swing, Fiji/ImageJ
 - **[Token Usage Monitor](https://github.com/MaksymTaran25/TokenUsageMonitor)** · macOS menu bar app that tracks Claude AI token usage and rate limits in real time, with multi-size widgets and per-model breakdowns · Swift, SwiftUI, WidgetKit
+- **[Sign Language Recognizer](https://github.com/MaksymTaran25/SignLanguageRecognizer)** · real-time ASL recognizer that reads 11 signs from an ordinary webcam, classifying hand-landmark trajectories with an MLP, 94% 5-fold cross-validated accuracy · Python, MediaPipe, scikit-learn
 
 ## Tech Stack
 
