@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/taranmaksym/">LinkedIn</a> ·
-  <a href="https://maksymtaran25.github.io">Portfolio</a> ·
+  <a href="https://taranmaksym.com">Portfolio</a> ·
   <a href="mailto:maksymtaran28@gmail.com">Email</a>
 </p>
 
