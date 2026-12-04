@@ -6,30 +6,33 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/taranmaksym/">LinkedIn</a> ·
   <a href="https://taranmaksym.com">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/taranmaksym/">LinkedIn</a> ·
   <a href="mailto:maksymtaran28@gmail.com">Email</a>
 </p>
 
-## About
+I build machine learning systems end to end: I train and evaluate the models, then write the software that runs them in production. My work covers computer vision, LLM applications and the full-stack code around them, in industry, in a startup I co-founded and in university research. Based in Salt Lake City, UT.
 
-I build the ML side of a self-hosted LLM workspace at UtahAILab and do research in three University of Utah labs. Most recently I worked end to end on a print-automation product at Interform, deploying computer vision and 3D reconstruction models into a .NET pipeline.
+## Projects
 
-Based in Salt Lake City, UT
+- **[GovMatch](https://github.com/MaksymTaran25/GovMatch)** · Describe a startup in plain English and get a ranked map of the US federal grants it could go after. It searches 1,348 federal programs on the machine with a local model and no API key. Built in two days by a team of three; I wrote the backend, the frontend and the scripts, and later added 160 unit tests and CI.<br><sub>Python · FastAPI · MongoDB · React</sub>
+- **[Cell Quant Studio](https://quantmycells.com)** · A Fiji/ImageJ application that counts cells and measures stains in fluorescence images of brain organoid sections. I parallelized its slowest step: 2.9x faster on a 4084 x 4084 image, with pixel-identical output. Built with Ivan Khimach ([source](https://github.com/KiViKatt/ImageJ-SingleCellQuantificationPlugin)).<br><sub>Python (Jython) · Java Swing · Fiji/ImageJ</sub>
+- **[Sign Language Recognizer](https://github.com/MaksymTaran25/SignLanguageRecognizer)** · Recognizes ASL signs in real time from an ordinary webcam and speaks them. Trained on 11 signs; adding one is a line of config plus your own recordings. The MLP it started with lost to logistic regression: as accurate, with a 143 KB model in place of 9.8 MB.<br><sub>Python · MediaPipe · scikit-learn</sub>
+- **[Token Usage Monitor](https://github.com/MaksymTaran25/TokenUsageMonitor)** · A macOS menu bar app and desktop widgets that show Claude rate-limit and token usage, installable with Homebrew.<br><sub>Swift · SwiftUI · WidgetKit</sub>
 
 ## Experience
 
-- **AI/ML Engineer Intern** · Interform · Aug 2026 - Nov 2026
-- **Machine Learning Engineer Intern** · Interform · May 2026 - Aug 2026
-- **Co-Founder** · Stealth AI Startup, Sandbox accelerator · Aug 2026 - Present
-- **Product Engineer** · UtahAILab · Jul 2026 - Present
-- **Undergraduate Research Assistant** · Utah Waves & Architected Materials Lab · Aug 2026 - Present
-- **Undergraduate Research Assistant** · Utah Lab of Artificial Intelligence Powered Systems · May 2025 - Present
-- **Undergraduate Research Assistant** · Laboratory for Experimental Economics and Finance · Apr 2026 - Present
+- **Product Engineer · UtahAILab** · Jul 2026 - Present<br>A self-hosted AI workspace that runs open-weight LLMs locally and routes each query to the best-suited local or cloud model.
+- **Co-Founder · [Citehook](https://citehook.com)** · Aug 2026 - Present<br>A B2B product that measures how often ChatGPT, Gemini, Perplexity and Copilot recommend a company. Fall 2026 cohort of the University of Utah's Sandbox accelerator.
+- **Undergraduate Research Assistant · University of Utah, 3 labs** · May 2025 - Present
+  - **Utah Waves & Architected Materials Lab** · Aug 2026 - Present · a swarm of AI agents that evaluates and fine-tunes machine learning models automatically
+  - **Laboratory for Experimental Economics and Finance** · Apr 2026 - Present · full-stack features for a real-time experimental-markets platform (Angular, Java, Spring Boot)
+  - **Utah Lab of Artificial Intelligence Powered Systems** · May 2025 - Present · a CNN-LSTM model that predicts target values from video sequences
+- **ML Engineer Intern, then AI/ML Engineer Intern · Interform** · May 2026 - Nov 2026<br>Automated business-card production end to end, saving 16-20 h of manual design work every day. Then built the AI/ML core of a logo placement system: SigLIP 2, Grounding DINO and MoGe-2 on ONNX Runtime in .NET.
 
 ## Education
 
-- **B.S. Data Science, minor in Fintech** · University of Utah · Aug 2024 - Apr 2027
+- **B.S. Data Science, AI emphasis, minor in Fintech** · University of Utah · Aug 2024 - Apr 2027
 - **Sandbox Startup Accelerator, Fall 2026 cohort** · University of Utah · Aug 2026 - Apr 2027
 - **B.A.Sc. Applied Mathematics / Data Science** · Inholland University of Applied Sciences, Amsterdam · Sep 2023 - Jun 2024
 
@@ -37,42 +40,19 @@ Based in Salt Lake City, UT
 
 - **NVIDIA's Choice Award** · A Breath of Fresh Air: AI Hackathon · NVIDIA · Jun 2025
 - **Best Technical Dashboard** · KPMG + Layton Construction Data Analytics Challenge · David Eccles School of Business · Nov 2025
-- **Top Ten, Early Talent Competition** · Wells Fargo × The Global Career Accelerator · Feb 2026
+- **Top Ten, Early Talent Competition** · Wells Fargo x The Global Career Accelerator · Feb 2026
 - **Aerospace Scholars Program** · Selected participant, Price College of Engineering · Dec 2025
-
-## Public Projects
-
-- **[Cell Quant Studio](https://quantmycells.com)** · open-source Fiji/ImageJ app that counts cells and measures stains in fluorescence images of brain organoid sections, with a click-through demo on its landing page; built with Ivan Khimach ([source](https://github.com/KiViKatt/ImageJ-SingleCellQuantificationPlugin)) · Python (Jython), Java Swing, Fiji/ImageJ
-- **[Token Usage Monitor](https://github.com/MaksymTaran25/TokenUsageMonitor)** · macOS menu bar app that tracks Claude AI token usage and rate limits in real time, with multi-size widgets and per-model breakdowns · Swift, SwiftUI, WidgetKit
-- **[Sign Language Recognizer](https://github.com/MaksymTaran25/SignLanguageRecognizer)** · real-time ASL recognizer that reads 11 signs from an ordinary webcam, classifying hand-landmark trajectories with an MLP, 94% 5-fold cross-validated accuracy · Python, MediaPipe, scikit-learn
-
-## Tech Stack
-
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=python,cs,java,ts,js,swift,html,css" alt="Python, C#, Java, TypeScript, JavaScript, Swift, HTML, CSS" />
-
-**ML frameworks**<br>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
-
-**Backend and web**<br>
-<img src="https://skillicons.dev/icons?i=dotnet,spring,fastapi,flask,react,angular,nextjs" alt=".NET, Spring Boot, FastAPI, Flask, React, Angular, Next.js" />
-
-**Data and databases**<br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" alt="PostgreSQL, MySQL, SQLite" />
-
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=git,github,maven,vitest" alt="Git, GitHub, Maven, Vitest" />
+- **Dean's List** · University of Utah · Fall 2024, Summer 2025, Spring 2026
 
 ## Skills
 
-- **Languages:** Python · C# · Java · TypeScript · SQL · Swift · JavaScript · HTML/CSS
-- **ML and AI:** Deep learning · Computer vision · LLMs · LLM integration · NLP · RAG · Generative AI · AI agents · Multi-agent systems · Multimodal models · Transformers · Fine-tuning · Model evaluation · Model deployment · Diffusion models · 3D reconstruction · Image processing · Signal processing · Optimization · Time series analysis · Predictive modeling · Statistical modeling · Responsible AI
-- **ML frameworks and models:** PyTorch · TensorFlow · Hugging Face · scikit-learn · ONNX Runtime · OpenCV · MONAI · timm · MNE-Python · Stable Diffusion (SDXL) · ControlNet · SigLIP 2 · Grounding DINO · MoGe-2 · EEG-DINO · Gemini API · Claude
-- **Data science:** Data preparation · Data wrangling · EDA · Statistical analysis · Data visualization · Data modeling · Pandas · NumPy · Matplotlib · Plotly
-- **Backend and web:** .NET · ASP.NET Core · Spring Boot · FastAPI · Flask · REST APIs · React · Angular · Angular Material · Next.js · RxJS · WebSockets
-- **Software engineering:** Software design · Object-oriented programming · Algorithms · Full-stack development · Unit testing
-- **Databases and BI:** PostgreSQL · MySQL · SQLite · SQLAlchemy · Power BI · Excel
-- **Apps and tools:** SwiftUI · WidgetKit · Keychain Services · Git · GitHub · Maven · Vitest · Homebrew · XcodeGen · Adobe InDesign (IDML) · PDF · Pantone/CMYK color
-- **Finance:** FinTech · Financial analysis · Financial markets · Economics · Bloomberg Terminal
-- **Communication:** English (professional) · Ukrainian (native) · Russian (native) · French (elementary) · Intercultural collaboration
-- **Startups:** Entrepreneurship · Product development · Software development
+- **Languages:** Python, C#, Java, TypeScript, JavaScript, SQL, Swift
+- **ML and AI:** Computer vision, LLMs, RAG, AI agents, fine-tuning, model evaluation, model deployment, 3D reconstruction, diffusion models, time series
+- **Frameworks:** PyTorch, TensorFlow, Hugging Face, scikit-learn, ONNX Runtime, OpenCV, MONAI, MNE-Python
+- **Backend and web:** .NET, ASP.NET Core, Spring Boot, FastAPI, Flask, React, Angular, Next.js, WebSockets
+- **Data:** Pandas, NumPy, PostgreSQL, MySQL, SQLite, SQLAlchemy, Power BI
+- **Tools:** Git, GitHub, Maven, Vitest, XcodeGen, Homebrew
+- **Finance:** Fintech, financial markets, economics, Bloomberg Terminal
+- **Spoken:** English (professional), Ukrainian (native), Russian (native), French (elementary)
+
+The full detail of each role and both resumes are on **[taranmaksym.com](https://taranmaksym.com)**.
